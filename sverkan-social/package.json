@@ -1,0 +1,27 @@
+{
+  "name": "@sverkan/social",
+  "version": "1.0.0",
+  "description": "Sverkan Social - The Community: Verified social network for real connections",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "echo 'Development server will start here'",
+    "dev:mock": "echo 'Development with mock data will start here'",
+    "build": "echo 'Build process will run here'",
+    "test": "echo 'Tests will run here'",
+    "lint": "echo 'Linting will run here'"
+  },
+  "keywords": [
+    "sverkan",
+    "social",
+    "community",
+    "verified",
+    "sweden"
+  ],
+  "author": "Sverkan Team",
+  "license": "PROPRIETARY",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/CKCHDX/Sverkan.git",
+    "directory": "sverkan-social"
+  }
+}

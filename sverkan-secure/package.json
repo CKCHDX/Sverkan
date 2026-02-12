@@ -1,0 +1,28 @@
+{
+  "name": "@sverkan/secure",
+  "version": "1.0.0",
+  "description": "Sverkan Secure - The Vault: Sovereign cloud storage and collaboration",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "echo 'Development server will start here'",
+    "dev:storage": "echo 'Storage service will start here'",
+    "dev:collaboration": "echo 'Collaboration service will start here'",
+    "build": "echo 'Build process will run here'",
+    "test": "echo 'Tests will run here'",
+    "lint": "echo 'Linting will run here'"
+  },
+  "keywords": [
+    "sverkan",
+    "storage",
+    "security",
+    "encryption",
+    "sweden"
+  ],
+  "author": "Sverkan Team",
+  "license": "PROPRIETARY",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/CKCHDX/Sverkan.git",
+    "directory": "sverkan-secure"
+  }
+}
