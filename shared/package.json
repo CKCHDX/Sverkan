@@ -1,0 +1,26 @@
+{
+  "name": "@sverkan/shared",
+  "version": "1.0.0",
+  "description": "Shared components and libraries for the Sverkan platform",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "echo 'Build shared libraries will run here'",
+    "test": "echo 'Tests will run here'",
+    "lint": "echo 'Linting will run here'",
+    "publish": "echo 'Publish to npm registry will run here'"
+  },
+  "keywords": [
+    "sverkan",
+    "shared",
+    "components",
+    "library",
+    "sweden"
+  ],
+  "author": "Sverkan Team",
+  "license": "PROPRIETARY",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/CKCHDX/Sverkan.git",
+    "directory": "shared"
+  }
+}

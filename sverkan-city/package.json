@@ -1,0 +1,27 @@
+{
+  "name": "@sverkan/city",
+  "version": "1.0.0",
+  "description": "Sverkan City - The Marketplace: Trusted local services and commerce",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "echo 'Development server will start here'",
+    "dev:seed": "echo 'Development with marketplace data will start here'",
+    "build": "echo 'Build process will run here'",
+    "test": "echo 'Tests will run here'",
+    "lint": "echo 'Linting will run here'"
+  },
+  "keywords": [
+    "sverkan",
+    "marketplace",
+    "services",
+    "local",
+    "sweden"
+  ],
+  "author": "Sverkan Team",
+  "license": "PROPRIETARY",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/CKCHDX/Sverkan.git",
+    "directory": "sverkan-city"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "@sverkan/id",
+  "version": "1.0.0",
+  "description": "Sverkan ID - The Key: Your verified digital identity and authentication",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "echo 'Development server will start here'",
+    "build": "echo 'Build process will run here'",
+    "test": "echo 'Tests will run here'",
+    "lint": "echo 'Linting will run here'"
+  },
+  "keywords": [
+    "sverkan",
+    "identity",
+    "authentication",
+    "bankid",
+    "sweden"
+  ],
+  "author": "Sverkan Team",
+  "license": "PROPRIETARY",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/CKCHDX/Sverkan.git",
+    "directory": "sverkan-id"
+  }
+}
